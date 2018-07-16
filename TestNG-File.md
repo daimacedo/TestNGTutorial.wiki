@@ -4,7 +4,7 @@ More than one testng file could be created in order to set different suit/test i
 
 Exemple from config.xml
 
-`<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+```<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
 <suite name="Teste Suite">
 	<test name="Teste">
 		<classes>
@@ -12,4 +12,4 @@ Exemple from config.xml
 			<class name="testclasses.TestNGSoftAssert"></class>
 		</classes>
 	</test>
-</suite>`
+</suite>```
