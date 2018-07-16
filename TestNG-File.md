@@ -11,4 +11,4 @@ Exemple from config.xml
 			<class name="testclasses.TestNGSoftAssert"></class>
 		</classes>
 	</test>
-</suite>```
+</suite>
