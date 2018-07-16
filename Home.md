@@ -6,7 +6,7 @@ The file needs to be created on the root path from the project, outside all fold
 
 * ### How to create a file to manage test suites
 
-* ### [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNG/wiki/Assert-x-SoftAssert)
+* ### [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNGTutorial/wiki/Assert-and-SoftAssert)
 
 * ### Groups/Priority/Dependent Methods/Timeout/Order Execution/ AlwaysRun
 
