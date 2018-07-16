@@ -12,5 +12,4 @@ Note: By default if one SoftAssert Pass, the @Test also pass, if you want in cas
 
 ```
 sa.assertAll();
-
 ```
