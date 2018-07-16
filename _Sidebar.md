@@ -2,7 +2,11 @@
 
 * ### [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNGTutorial/wiki/Assert-and-SoftAssert)
 
-* ### Groups/Priority/Dependent Methods/Timeout/Order Execution/ AlwaysRun
+* ### Groups
+
+Priority
+
+Dependent MethodsTimeout/Order Execution/ AlwaysRun
 
 * ### After and Before Method
 
