@@ -4,9 +4,13 @@
 
 * ### Groups
 
-Priority
+* ### Priority
 
-Dependent MethodsTimeout/Order Execution/ AlwaysRun
+* ### Dependent MethodsTimeout
+
+* ### Order Execution
+
+* ### AlwaysRun
 
 * ### After and Before Method
 
