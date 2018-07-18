@@ -4,7 +4,7 @@
 
 * ### [Groups](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-Groups)
 
-* ### Priority
+* ### [Priority](https://github.com/daimacedo/TestNGTutorial/wiki/Working-with-priority)
 
 * ### Dependent MethodsTimeout
 
