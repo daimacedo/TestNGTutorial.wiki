@@ -13,3 +13,5 @@
 * ### [AlwaysRun](https://github.com/daimacedo/TestNGTutorial/wiki/Always-Run)
 
 * ### [After and Before](https://github.com/daimacedo/TestNGTutorial/wiki/After-and-Before)
+
+* ### Ignore and Enabled
