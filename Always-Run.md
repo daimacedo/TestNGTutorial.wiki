@@ -34,4 +34,6 @@ In this case we have one Test and one BeforeMethod, this test belongs to group. 
 ```
 If BeforeMethod did not have the parameter `"AlwaysRun = true"`, it wont run, because just the methods inside the group "bike" would run, and the BeforeMethods doesn't belong to any group. To fix this, we set the BeforeMethod to always run.
 
- 
+_For before methods (beforeSuite, beforeTest, beforeTestClass and beforeTestMethod, but not beforeGroups)._
+
+_For after methods (afterSuite, afterClass, beforeTestClass and beforeTestMethod): If set to true, this configuration method will be run even if one or more methods invoked previously failed or was skipped._
