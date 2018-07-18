@@ -6,7 +6,7 @@
 
 * ### [Priority](https://github.com/daimacedo/TestNGTutorial/wiki/Working-with-priority)
 
-* ### Dependent MethodsTimeout
+* ### Dependent Methods and Timeout
 
 * ### Order Execution
 
