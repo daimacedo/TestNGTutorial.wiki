@@ -12,8 +12,4 @@
 
 * ### [AlwaysRun](https://github.com/daimacedo/TestNGTutorial/wiki/Always-Run)
 
-* ### After and Before Method
-
-* ### After and Before Test
-
-* ### After and Before Suit
+* ### After and Before
