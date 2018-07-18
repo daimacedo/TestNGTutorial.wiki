@@ -19,3 +19,15 @@ Example of config file grouping tests.
 	</test>
 </suite>
 ```
+In the case above, only the @Tests containing the group = "bikes" will be run. All others, won't be.
+
+If you have a class, with many tests, and all of them belong a group (example, group = "cars"), and in this same class you have tag @Before/@After, this @Before/@After won't run too. Because just the Tests checked with the group "cars" will run. A way to force @Before/@After run, even a group is set, is mark the tag @Before with attribute "AlwaysRun=True" inside the java class.
+
+Example:
+```
+	@BeforeMethod(alwaysRun=true)
+	public void setUp()
+	{
+		System.out.println("Before Method running");
+	}
+```
