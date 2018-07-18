@@ -1,4 +1,4 @@
-**@BeforeSuite: ** The annotated method will be run before all tests in this suite.
+### @BeforeSuite: The annotated method will be run before all tests in this suite.
 
 **@AfterSuite: **The annotated method will be run after all tests in this suite.
 
