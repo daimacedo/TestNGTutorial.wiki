@@ -17,6 +17,6 @@ Exemple from config.xml
 ```
 _****Important information:****_
 
-_****A name is required to the tag <test>. An error will occurs if we don't name the tag `<test>`****_
+_****The tag <test> requires a name. An error will occurs if we don't name the tag `<test>`****_
 
-_****The tag <classes> is also required. Even we have a group to run, it is necessary set all classes from test we want to run.****_
+_****The tag <classes> is required on file.xml config. Even we have a group to run, it is necessary set all classes from test we want to run.****_
