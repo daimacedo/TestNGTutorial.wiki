@@ -2,7 +2,7 @@
 
 * ### [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNGTutorial/wiki/Assert-and-SoftAssert)
 
-* ### Groups
+* ### [Groups](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-Groups)
 
 * ### Priority
 
