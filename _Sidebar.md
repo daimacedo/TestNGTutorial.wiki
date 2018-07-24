@@ -1,26 +1,26 @@
-* ### [How to create a file to manage test suites](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-File)
+* [How to create a file to manage test suites](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-File)
 
-* ### [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNGTutorial/wiki/Assert-and-SoftAssert)
+* [Assert and SoftAssert on TestNG](https://github.com/daimacedo/TestNGTutorial/wiki/Assert-and-SoftAssert)
 
-* ### [Groups](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-Groups)
+* [Groups](https://github.com/daimacedo/TestNGTutorial/wiki/TestNG-Groups)
 
-* ### [Priority](https://github.com/daimacedo/TestNGTutorial/wiki/Working-with-priority)
+* [Priority](https://github.com/daimacedo/TestNGTutorial/wiki/Working-with-priority)
 
-* ### [Dependent Methods and Timeout](https://github.com/daimacedo/TestNGTutorial/wiki/Dependent-Methods)
+* [Dependent Methods and Timeout](https://github.com/daimacedo/TestNGTutorial/wiki/Dependent-Methods)
 
-* ### [Execution Order](https://github.com/daimacedo/TestNGTutorial/wiki/Preserver-Order)
+* [Execution Order](https://github.com/daimacedo/TestNGTutorial/wiki/Preserver-Order)
 
-* ### [AlwaysRun](https://github.com/daimacedo/TestNGTutorial/wiki/Always-Run)
+* [AlwaysRun](https://github.com/daimacedo/TestNGTutorial/wiki/Always-Run)
 
-* ### [After and Before](https://github.com/daimacedo/TestNGTutorial/wiki/After-and-Before)
+* [After and Before](https://github.com/daimacedo/TestNGTutorial/wiki/After-and-Before)
 
-* ### [Ignore and Enabled](https://github.com/daimacedo/TestNGTutorial/wiki/Ignore-and-Enabled-Tests)
+* [Ignore and Enabled](https://github.com/daimacedo/TestNGTutorial/wiki/Ignore-and-Enabled-Tests)
 
-* ### [Parallel Execution]
+* [Parallel Execution]
 
-* ### [Data Providers]
+* [Data Providers]
 
-* ### [ITResults]
+* [ITResults]
 
-* ### [Listerners]
-   * #### [Como abrir]
+* [Listerners]
+   * [Como abrir]
