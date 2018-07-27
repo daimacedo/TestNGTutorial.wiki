@@ -47,7 +47,7 @@ This test will run 3 times, because in our DataProvider we have 3 groups of data
 In our tag @Test we have to call our dataProvider, passing the name of dataProvider we will use. And if the data provider is in a different class, we need to provide the class name, where the DataProvider is. Like this:
 `@Test(dataProvider="inputs", dataProviderClass=DataProvider.class)`
 
-Other important point is, we have to pass the values by parameters, in our DataProvider.class we have defined an object wich 2 positions `Object[][] getData` and this positions received 3 groups of 2 strings which one `{{"Citroen","c3"},{"VW","Jetta"},{"Honda","Civic"}};` .
+Other important point is, we have to pass the values by parameters, in our DataProvider.class we have defined an object with 2 positions `Object[][] getData` and this positions received 3 groups of 2 strings which one `{{"Citroen","c3"},{"VW","Jetta"},{"Honda","Civic"}};` .
 
 So in the @Test we have to define 2 String to receive the 2 values of each group of data. (It has to be the exactly number of parameters coming from DataProvider we are using.)
 
