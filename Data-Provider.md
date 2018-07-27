@@ -38,7 +38,8 @@ public class TestDataProvider {
 
 This test will run 3 times, because in our DataProvider we have 3 groups of datas.
 
-```{{"Citroen","c3"},
+```
+{{"Citroen","c3"},
   {"VW","Jetta"},
   {"Honda","Civic"}};
 ```
