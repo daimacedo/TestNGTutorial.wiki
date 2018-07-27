@@ -22,7 +22,7 @@
 
 * [Data Providers](https://github.com/daimacedo/TestNGTutorial/wiki/Data-Provider)
 
-* [ITResults]
+* [ITResults](https://github.com/daimacedo/TestNGTutorial/wiki/ITestResult)
 
 * [Listerners]
    * [Invoke Methods Listener]
