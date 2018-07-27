@@ -16,7 +16,7 @@
 
 * [Ignore and Enabled](https://github.com/daimacedo/TestNGTutorial/wiki/Ignore-and-Enabled-Tests)
 
-* [Parameters]
+* [Parameters](https://github.com/daimacedo/TestNGTutorial/wiki/Parameters)
 
 * [Parallel Execution]
 
