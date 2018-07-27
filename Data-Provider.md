@@ -35,11 +35,13 @@ public class TestDataProvider {
 }
 
 ```
+
 This test will run 3 times, because in our DataProvider we have 3 groups of datas.
 
 ```{{"Citroen","c3"},
   {"VW","Jetta"},
-  {"Honda","Civic"}};```
+  {"Honda","Civic"}};
+```
 
 In our tag @Test we have to call our dataProvider, passing the name of dataProvider we will use. And if the data provider is in a different class, we need to provide the class name, where the DataProvider is. Like this:
 `@Test(dataProvider="inputs", dataProviderClass=DataProvider.class)`
