@@ -28,7 +28,7 @@ This <value> can be a:
 
 **_parallel="classes": TestNG will run all the methods in the same class in the same thread, but each class will be run in a separate thread._**
 
-Other important parameter is thread-count, it means how many threads will run in parallel, for example, if you have parameterized it in 2 threads, and you have 4 test tags, the tests will starting running 2 tests tags, when one of them finish them the other one will start. (This parameter is really important because should be set according to process power of you server, maybe 10 threads in parallel can broke the pipeline)
+Other important parameter is thread-count, it means how many threads will run in parallel, for example, if you have parameterized it in 2 threads, and you have 4 test tags, the tests will starting running 2 tests tags, when one of them finish them the other one will start. (This parameter is really important because should be set according to process power of your server, maybe 10 threads in parallel can break the pipeline)
 
 Is also possible running more than 1 suite in parallel using the command line like this:
 
