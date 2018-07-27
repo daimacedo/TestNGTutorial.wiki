@@ -14,7 +14,8 @@ Something like this:
 			<class name="testclasses.TestNG_TestParameters"></class>
 		</classes>
 	</test>
-</suite>```
+</suite>
+```
 
 In our code, a tag should be defined to set a parameter, this tag is @Parameter, above the @Test/@Before, etc annotation and receive the exactly name given on xml file.
 A variable should be set into the method as a parameters to receive the "value" contained into tav <parameter> in xml file.
