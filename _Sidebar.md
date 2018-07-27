@@ -20,7 +20,7 @@
 
 * [Parallel Execution](https://github.com/daimacedo/TestNGTutorial/wiki/Parallel-Execution)
 
-* [Data Providers]
+* [Data Providers](https://github.com/daimacedo/TestNGTutorial/wiki/Data-Provider)
 
 * [ITResults]
 
