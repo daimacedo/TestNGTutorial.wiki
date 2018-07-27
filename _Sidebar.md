@@ -18,7 +18,7 @@
 
 * [Parameters](https://github.com/daimacedo/TestNGTutorial/wiki/Parameters)
 
-* [Parallel Execution]
+* [Parallel Execution](https://github.com/daimacedo/TestNGTutorial/wiki/Parallel-Execution)
 
 * [Data Providers]
 
