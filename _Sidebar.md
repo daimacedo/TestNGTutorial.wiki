@@ -16,6 +16,8 @@
 
 * [Ignore and Enabled](https://github.com/daimacedo/TestNGTutorial/wiki/Ignore-and-Enabled-Tests)
 
+* [Parameters]
+
 * [Parallel Execution]
 
 * [Data Providers]
