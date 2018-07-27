@@ -13,7 +13,7 @@ An example of usage of ITestResult it catch the status of a run test.
 		}
 	}
 ```
-It can be used to manage the result of tests. I take actions based on that.
+It can be used to manage the result of tests. I take actions based on that. In this case, after each method, the afterMethod will verify the status of the test and make an action on that. I can for example, take a screenshot if the test fails.
 
 JavaDoc
 
