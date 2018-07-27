@@ -22,11 +22,11 @@ The code bellow shows an example of parallel tests:
 The parallelism should be set int the tag <suite>  with the parameter parallel = "<value>".
 This <value> can be a:
 
-_parallel="methods": TestNG will run all your test methods in separate threads. For example, if you have 30 methods, each of them will run in an separated thread, counting 30 threads._
+**_parallel="methods": TestNG will run all your test methods in separate threads. For example, if you have 30 methods, each of them will run in an separated thread, counting 30 threads._**
 
-_parallel="tests": TestNG will run all the methods in the same <test> tag in the same thread, but each <test> tag will be in a separate thread. (This is the most used)_
+**_parallel="tests": TestNG will run all the methods in the same <test> tag in the same thread, but each <test> tag will be in a separate thread. (This is the most used)_**
 
-_parallel="classes": TestNG will run all the methods in the same class in the same thread, but each class will be run in a separate thread._
+**_parallel="classes": TestNG will run all the methods in the same class in the same thread, but each class will be run in a separate thread._**
 
 Other important parameter is thread-count, it means how many threads will run in parallel, for example, if you have parameterized it in 2 threads, and you have 4 test tags, the tests will starting running 2 tests tags, when one of them finish them the other one will start. (This parameter is really important because should be set according to process power of you server, maybe 10 threads in parallel can broke the pipeline)
 
