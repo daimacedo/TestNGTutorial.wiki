@@ -24,6 +24,6 @@
 
 * [ITResults](https://github.com/daimacedo/TestNGTutorial/wiki/ITestResult)
 
-* [Listerners](https://github.com/daimacedo/TestNGTutorial/wiki/Listeners)
+* [Listeners](https://github.com/daimacedo/TestNGTutorial/wiki/Listeners)
    * [Invoke Methods Listener]
    * [ITestListener]
