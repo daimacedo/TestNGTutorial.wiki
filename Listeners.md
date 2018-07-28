@@ -10,11 +10,12 @@ To use a listener, is necessary create a class, containing a override of methods
 It also required to set in our Test Class or in our xml file (config) set what class listener are we using.
 
 On the class: 
+
 `@Listeners(Listener_ITestListener.class) `
 
 On the xml config:
 ```
-		<listeners>
-			<listener class-name="listeners.Listener_ITestListener"></listener>
-		</listeners>
+<listeners>
+	<listener class-name="listeners.Listener_ITestListener"></listener>
+</listeners>
 ```
